@@ -4,14 +4,22 @@ Welcome to the JiGS wiki!
 
 [Installation](Installation)
 
-[Player versus PLayer](Player versus PLayer)
+[Player versus Player](Player versus PLayer)
+
 [Player versus NPC](Player versus PLayer)
+
 [Buildings](Buildings)
+
     Factories
+
     Mines
+
     Shops-Farms
+
     Food Processing Plants
+
     Generators
+
     Reprocessors
 
 [Hacking](Hacking)
