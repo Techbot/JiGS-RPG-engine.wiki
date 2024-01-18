@@ -1,5 +1,5 @@
 
-I'd recommend you register and play the game at [http://www.eclecticmeme.com](http://www.eclecticmeme.com) and decide if it is worth the hassle. Running an RPG is not a trivial task.
+I'd recommend you register and play the game at [https://www.eclecticmeme.com](https://www.eclecticmeme.com) and decide if it is worth the hassle. Running an RPG is not a trivial task.
 
 A complete lampstack , a fundamental understanding of Drupalcms (and a bit of php/mysql might help too) will be required.
 
