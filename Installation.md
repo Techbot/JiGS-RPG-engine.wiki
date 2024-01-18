@@ -6,13 +6,25 @@ A complete lampstack , a fundamental understanding of Drupalcms (and a bit of ph
 Later I'll document some stuff on cron jobs or better yet php daemons, so stay tuned. [edit] likely to be replaced with node based AgendaJs.
 There are three distinct sections. That might end up being separated into their own repos.
 
-1. Drupal (PhP)
-2. Vue and PhaserJs system 
-3. The Node Server and Colyseus and Serverside Physicssystem  P2Js 
+Php, Mysql, Curl,unzip,pdo mbstring
 
-1) First install Drupal using composer
+1) First install Drupal using composer 
+2) Install these modules
+Profile, 
+Entity, 
+Theme Switcher Rules, 
+Paragraphs, 
+Entity Reference Revisions, 
+Pathauto, 
+Token 
+
+
 2) Upload this code to the modules/custom directory and install
+
+
 3) Via the commmand line build the client: client/npm run build
 4) Via the command line start the server : server/ node index.js
+
+
 
 
